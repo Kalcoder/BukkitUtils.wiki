@@ -45,3 +45,5 @@ To use the JAR file as an external library, follow these steps
 5. Select your module in Modules and go to the Dependencies tab
 6. Click Add (Alt+Insert) -> JARs or Directories... and select your `libs` directory that you created.
 7. Click OK to save changes
+
+[Next](https://github.com/Kalcoder/BukkitUtils/wiki/Creating-a-Command)
